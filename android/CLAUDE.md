@@ -1,0 +1,2 @@
+@AGENTS.md
+@docs/AI_RULES_ANDROID.md

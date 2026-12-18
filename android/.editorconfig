@@ -1,0 +1,89 @@
+# 최상위 EditorConfig 파일 지정
+root = true
+
+# 모든 파일에 적용할 공통 설정
+[*]
+
+# 문자 인코딩 UTF-8 설정
+charset = utf-8
+
+# 파일 마지막 줄 개행 추가
+insert_final_newline = true
+
+# 줄 끝 불필요한 공백 제거
+trim_trailing_whitespace = true
+
+# 들여쓰기 방식 공백 사용
+indent_style = space
+
+# 기본 들여쓰기 크기 4칸 설정
+indent_size = 4
+
+# Kotlin 및 Kotlin Script 파일에 적용할 설정
+[*.{kt,kts}]
+
+# Android Studio 기본 코드 스타일 적용
+ktlint_code_style = android_studio
+
+# 코드 한 줄의 최대 길이 제한 해제
+max_line_length = off
+
+# @Composable 함수의 PascalCase 네이밍 허용
+ktlint_function_naming_ignore_when_annotated_with = Composable
+
+# Kotlin 파일명과 선언 이름 일치 규칙 비활성화
+ktlint_standard_filename = disabled
+
+# 함수 호출 시 후행 쉼표 강제 규칙 비활성화
+ktlint_standard_trailing-comma-on-call-site = disabled
+
+# 함수 및 클래스 선언 시 후행 쉼표 강제 규칙 비활성화
+ktlint_standard_trailing-comma-on-declaration-site = disabled
+
+# 들여쓰기 검사 규칙 활성화
+ktlint_standard_indent = enabled
+
+# import 구문의 정렬 순서 검사 활성화
+ktlint_standard_import-ordering = enabled
+
+# 와일드카드 import 사용 금지 규칙 비활성화
+ktlint_standard_no-wildcard-imports = disabled
+
+# 함수 선언부의 줄바꿈 및 배치 규칙 활성화
+ktlint_standard_function-signature = enabled
+
+# 단일 표현식 함수의 본문 작성 방식 규칙 비활성화
+ktlint_standard_function-expression-body = disabled
+
+# 코드 줄바꿈 및 배치 규칙 비활성화
+ktlint_standard_wrapping = disabled
+
+# 구문 단위 줄바꿈 규칙 비활성화
+ktlint_standard_statement-wrapping = disabled
+
+# 람다 표현식의 작성 형식 규칙 비활성화
+ktlint_standard_function-literal = disabled
+
+# 함수 호출 인자 목록의 줄바꿈 규칙 비활성화
+ktlint_standard_argument-list-wrapping = disabled
+
+# 여러 줄 if-else 구문의 작성 형식 규칙 비활성화
+ktlint_standard_multiline-if-else = disabled
+
+# when 조건 분기 사이의 빈 줄 규칙 비활성화
+ktlint_standard_blank-line-between-when-conditions = disabled
+
+# KDoc 주석 작성 형식 검사 비활성화
+ktlint_standard_kdoc = disabled
+
+# 주석이 포함된 선언부 사이의 공백 규칙 비활성화
+ktlint_standard_spacing-between-declarations-with-comments = disabled
+
+# 여러 줄 표현식의 줄바꿈 규칙 비활성화
+ktlint_standard_multiline-expression-wrapping = disabled
+
+# 연속 메서드 호출 체인의 줄바꿈 규칙 비활성화
+ktlint_standard_chain-method-continuation = disabled
+
+# 함수 표현식 본문을 항상 다음 줄에 배치
+ktlint_function_signature_body_expression_wrapping = always

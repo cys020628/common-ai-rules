@@ -1,0 +1,15 @@
+# local.properties 예시. 실제 값은 local.properties 에만 작성 (git 제외)
+# 이 파일에는 키 이름만 두고 값은 비워 둡니다.
+sdk.dir=
+
+# 서버 주소 (끝의 / 생략)
+SERVER_BASE_URL=
+
+# 릴리스 서명 (없으면 debug 키로 서명)
+RELEASE_STORE_FILE=
+RELEASE_STORE_PASSWORD=
+RELEASE_KEY_ALIAS=
+RELEASE_KEY_PASSWORD=
+
+# 이 PC 의 다른 저장소 위치 (Gradle 은 쓰지 않고, AI 세션과 사람이 읽는 용도)
+# 형식: REFERENCE_<이름>_DIR=<폴더 경로>

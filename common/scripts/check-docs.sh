@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #
 # 문서를 점검합니다 (기본은 현재 폴더).
-#   bash scripts/check-docs.sh [프로젝트 경로]
+#   bash scripts/check-docs.sh [프로젝트 경로]   (프로젝트 루트의 scripts/ 에 복사해 쓰는 경우)
 # - 절대경로 하드코딩, 비밀 값처럼 보이는 문자열
 # - 마크다운의 깨진 상대 링크
 # - HANDOFF 기준일과 길이, WORK_LOG 길이
@@ -33,9 +33,9 @@ fi
 
 echo "== 깨진 상대 링크"
 for f in "${files[@]}"; do
-    #  이 저장소(템플릿 원본)를 점검할 때 core/ 의 링크는 프로젝트에 설치된 뒤에야 유효하므로 건너뜀
-    if [ -f core/AGENTS.md.template ]; then
-        case "$f" in ./core/*) continue ;; esac
+    #  이 저장소(원본)를 점검할 때 common/·android/·backend/ 안의 링크는 프로젝트에 복사된 뒤에야 유효하므로 건너뜀
+    if [ -f common/docs/AI_RULES.md ] && [ -f README.md ] && [ -d android ]; then
+        case "$f" in ./common/*|./android/*|./backend/*) continue ;; esac
     fi
     base="$(dirname "$f")"
     #  [글](경로) 형태에서 http·#·mailto 를 뺀 경로만 확인 (코드 블록 안은 구분하지 않음)
